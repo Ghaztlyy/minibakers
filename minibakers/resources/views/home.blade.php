@@ -37,7 +37,7 @@
 			  <a class="dropdown-item" href="products.html#filipinodelicacies">Delicacies</a>
 		  </li>
 		  <li class="rightfloat"> <a class="menus pd" href="about.html">About Us</a></li>
-		  <li><a class="rightfloat menus pd active" href="index.html">Home</a></li>
+		  <li><a class="rightfloat menus pd active" href="{{ url('/') }}">Home</a></li>
 		</ul>
 	</nav>
 
